@@ -1,72 +1,46 @@
+# Marlyng Morales
+### Financial & Data Analytics Consultant | Machine Learning | Business Intelligence
 
-# Hi, I'm Marlyng Morales
+**MBA · MS in Data Analytics · Graduate Certificate in Finance**
 
-### Financial & Data Analytics Consultant
+I'm a consultant based in Miami, Florida, with a background in finance, business operations and data analytics. I enjoy working with numbers, but what matters most to me is understanding the story behind them and helping businesses make better decisions.
 
-**MBA | MS Data Analytics | Graduate Certificate in Finance**
+My experience spans financial services, taxation, business analysis and operations leadership. I've worked with Python and machine learning for several years, and I use that technical foundation alongside my business experience to approach problems from both perspectives.
 
-Transforming complex data into actionable business insights.
+Through Vision Vault Consulting, I help businesses understand their financial performance, organize their data and turn that information into clear, practical next steps.
 
----
+## Selected projects
 
-## About Me
+| Project | What I worked on |
+|---|---|
+| [**Predicting Household Financial Distress**](https://github.com/Marlyng26/Household-Financial-Distress) | Graduate research using Random Forest to classify reported financial distress. **84.4% reported accuracy, 83% distress recall and 0.923 ROC AUC** on the original holdout. |
+| [Loan Approval Analysis](https://github.com/Marlyng26/Loan-Analysis) | Logistic regression and random forest classification using Python; model comparison against a baseline. |
+| [Financial Analysis with Python](https://github.com/Marlyng26/PyBankPyPoll-Analysis) | Automated monthly financial summaries using CSV data and Python. |
+| [Stock Market Analysis](https://github.com/Marlyng26/Stock-Market-Analysis) | Excel and VBA automation for stock price changes, trading volume and annual reporting. |
+| [Employee & Salary Analysis](https://github.com/Marlyng26/Employee-Analysis) | PostgreSQL queries, relational modeling, Python and salary visualization. |
+| [Music Genre Classification](https://github.com/Marlyng26/music_machinelearning) | A small decision-tree exercise demonstrating model training and evaluation in scikit-learn. |
 
-I am a financial and data analytics professional with a multidisciplinary background in business strategy, financial services, taxation, and operational leadership.
+## What I do
 
-I leverage data analytics, financial modeling, and business intelligence to help organizations improve performance, streamline operations, and make informed decisions.
+- Financial analysis, modeling and reporting
+- Predictive analytics and machine learning
+- Data cleaning, visualization and dashboard development
+- Business intelligence, performance analysis and process automation
+- Bookkeeping and reconciliation
 
-## Technical Skills
+## Tools I work with
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-005571?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-
-
-## Areas of Expertise
-
-- Financial Analysis & Modeling
-- Business Intelligence & Reporting
-- Predictive Analytics & Machine Learning
-- Data Cleaning & Visualization
-- Statistical Analysis
-- Business Process Automation
-- Bookkeeping & Financial Reporting
-
-## Featured Research
-
-### Predicting Household Financial Distress
-
-Graduate capstone research applying machine learning to identify indicators of household financial vulnerability.
-
-| Performance Metric | Result |
-|---|---:|
-| Model Accuracy | 84.4% |
-| Model Recall | Approximately 83% |
+**Python** (pandas, NumPy, scikit-learn) · **SQL** (PostgreSQL) · **R** · **Tableau** · **Power BI** · **Excel**
 
 ## Education
 
-- Master of Science in Data Analytics
-- Master of Business Administration
-- Graduate Certificate in Finance
+- Master of Science in Data Analytics — St. Thomas University
+- Master of Business Administration — St. Thomas University
+- Graduate Certificate in Finance — St. Thomas University
 - Data Analytics Bootcamp — University of Miami
 
-## Professional Services
+## Let's connect
 
-- Financial and business analysis
-- Interactive dashboards
-- Data analytics and reporting
-- Financial modeling
-- Bookkeeping and reconciliation
-- Business process automation
-
-## Let's Connect
-
-Open to freelance consulting engagements, collaborative projects, and professional opportunities.
+I'm open to consulting engagements, analytics projects and professional collaborations where I can contribute both my technical skills and my business background.
 
 [Vision Vault Consulting](https://visionvaultconsulting.com)
-
-
-
